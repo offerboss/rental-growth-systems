@@ -8,6 +8,7 @@
 import type { ReactNode } from "react";
 
 import { EXTERNAL_LINK_PROPS } from "../../lib/links";
+import RentalMarketingCalculator from "../system/RentalMarketingCalculator";
 import YouTubeEmbed from "../system/YouTubeEmbed";
 import type { ContentBlock } from "../../../content/resources";
 
@@ -58,6 +59,14 @@ function BlockNode({ block }: { block: ContentBlock }) {
     return (
       <div className="mt-2">
         <YouTubeEmbed videoId={block.videoId} title={block.title} />
+      </div>
+    );
+  }
+
+  if (block.type === "calculator") {
+    return (
+      <div className="mt-2">
+        <RentalMarketingCalculator />
       </div>
     );
   }
