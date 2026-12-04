@@ -1,7 +1,7 @@
 // Central place for the values that show up across metadata, robots.txt,
 // sitemap.xml and JSON-LD. Update here rather than editing individual files.
 
-export const SITE_URL = "https://rentalgrowthsystems.com";
+export const SITE_URL = "https://www.rentalgrowthsystems.com";
 export const SITE_NAME = "Rental Growth Systems";
 
 export const DEFAULT_TITLE =
