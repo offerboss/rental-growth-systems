@@ -85,7 +85,7 @@ export type ResourceInput = {
 export type Resource = ResourceInput & { readingTime: string };
 
 // Small helper for building the "[label](url)" inline-link syntax above.
-const link = (label: string, href: string) => `[${label}](${href})`;
+export const link = (label: string, href: string) => `[${label}](${href})`;
 
 const RESOURCE_INPUTS: ResourceInput[] = [
   {

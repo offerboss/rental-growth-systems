@@ -7,7 +7,7 @@
 
 import { PLATFORM_URLS } from "../app/lib/links";
 import type { ContentBlock } from "./resources";
-import { getResourceBySlug, type Resource } from "./resources";
+import { getResourceBySlug, link, type Resource } from "./resources";
 
 export type ChallengeItem = {
   title: string;
@@ -49,10 +49,10 @@ const INDUSTRIES: Industry[] = [
   {
     slug: "dumpster-rental",
     name: "Dumpster Rental",
-    metaTitle: "Growth Systems for Dumpster Rental Companies",
+    metaTitle: "Dumpster Rental Marketing & Lead Generation",
     metaDescription:
-      "Rental Growth Systems helps dumpster rental companies acquire more customers, streamline quoting and follow-up, and build repeat contractor relationships.",
-    heroHeadline: "Growth Systems for Dumpster Rental Companies",
+      "Dumpster rental marketing and lead generation — acquire more customers, streamline quoting and follow-up, and build repeat contractor relationships.",
+    heroHeadline: "Marketing and Lead Generation for Dumpster Rental Companies",
     heroSubheadline:
       "Rental Growth Systems helps dumpster rental companies acquire more local customers, streamline quoting and dispatch, and turn one-time haulers into repeat contractor accounts.",
     intro: [
@@ -102,6 +102,10 @@ const INDUSTRIES: Industry[] = [
           "Clear, fast online quoting instead of a \"call for pricing\" page",
         ],
       },
+      {
+        type: "paragraph",
+        text: `See our guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")} and ${link("getting more dumpster rental leads", "/resources/how-to-get-more-dumpster-rental-leads")} for the practical side of this.`,
+      },
     ],
     infrastructureSystems: [
       {
@@ -116,6 +120,10 @@ const INDUSTRIES: Industry[] = [
           "Call routing or overflow coverage during busy delivery hours",
           "A simple system for tracking which leads have actually been followed up on",
         ],
+      },
+      {
+        type: "paragraph",
+        text: "In practice, this is usually a CRM paired with automation for the repetitive steps — not a single tool, and not something that requires a dedicated ops hire to run.",
       },
     ],
     customerValueSystems: [
@@ -140,7 +148,11 @@ const INDUSTRIES: Industry[] = [
       description:
         "Rolloff Dumpster Finder is a dumpster rental directory operated by Rental Growth Systems. Listed companies show up in front of customers who are actively comparing dumpster rental options in their area — a complement to the acquisition systems above, not a replacement for them.",
     },
-    relatedResources: ["how-to-get-more-dumpster-rental-leads", "rental-company-speed-to-lead"],
+    relatedResources: [
+      "how-to-get-more-dumpster-rental-leads",
+      "seo-for-dumpster-rental-companies",
+      "rental-company-speed-to-lead",
+    ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
     ctaCopy:
       "Let's talk about your dumpster rental business and how Rental Growth Systems can help you book more jobs.",
@@ -148,10 +160,10 @@ const INDUSTRIES: Industry[] = [
   {
     slug: "portable-toilet-rental",
     name: "Portable Toilet Rental",
-    metaTitle: "Growth Systems for Portable Toilet Rental Companies",
+    metaTitle: "Portable Toilet Rental Marketing & Lead Generation",
     metaDescription:
-      "Rental Growth Systems helps portable toilet rental companies acquire more event and construction customers and build smarter quoting, servicing, and follow-up systems.",
-    heroHeadline: "Growth Systems for Portable Toilet Rental Companies",
+      "Portable toilet rental marketing and lead generation — acquire more event and construction customers with smarter quoting, servicing, and follow-up.",
+    heroHeadline: "Marketing and Lead Generation for Portable Toilet Rental Companies",
     heroSubheadline:
       "Rental Growth Systems helps portable toilet rental companies acquire more event and construction customers, build smarter quoting and servicing systems, and turn one-time rentals into repeat accounts.",
     intro: [
@@ -201,6 +213,10 @@ const INDUSTRIES: Industry[] = [
           "Fast quoting that accounts for unit type, quantity, and rental length",
         ],
       },
+      {
+        type: "paragraph",
+        text: `See our guides on ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")} and ${link("getting more portable toilet rental leads", "/resources/how-to-get-more-portable-toilet-rental-leads")} for the practical side of this.`,
+      },
     ],
     infrastructureSystems: [
       {
@@ -215,6 +231,10 @@ const INDUSTRIES: Industry[] = [
           "Simple online pricing by unit type where possible",
           "A shared system that tracks servicing schedules and rental terms, not just the initial sale",
         ],
+      },
+      {
+        type: "paragraph",
+        text: "In practice, this is usually a CRM that tracks both the initial sale and the ongoing servicing schedule, paired with automation for the repetitive follow-up steps.",
       },
     ],
     customerValueSystems: [
@@ -241,6 +261,7 @@ const INDUSTRIES: Industry[] = [
     },
     relatedResources: [
       "how-to-get-more-portable-toilet-rental-leads",
+      "seo-for-portable-toilet-rental-companies",
       "rental-company-speed-to-lead",
     ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
@@ -250,10 +271,10 @@ const INDUSTRIES: Industry[] = [
   {
     slug: "restroom-trailer-rental",
     name: "Restroom Trailer Rental",
-    metaTitle: "Growth Systems for Restroom Trailer Companies",
+    metaTitle: "Restroom Trailer Rental Marketing",
     metaDescription:
-      "Rental Growth Systems helps restroom trailer companies acquire more event customers, present their fleet effectively online, and build lasting referral relationships.",
-    heroHeadline: "Growth Systems for Restroom Trailer Companies",
+      "Restroom trailer rental marketing — acquire more event customers, present your fleet effectively online, and build lasting referral relationships.",
+    heroHeadline: "Marketing for Restroom Trailer Rental Companies",
     heroSubheadline:
       "Rental Growth Systems helps restroom trailer companies acquire more event customers, present their fleet online the way high-consideration buyers expect, and build lasting relationships with planners and venues.",
     intro: [
@@ -303,6 +324,10 @@ const INDUSTRIES: Industry[] = [
           "A quote process that captures event date, site access, and guest count upfront",
         ],
       },
+      {
+        type: "paragraph",
+        text: `See our guide on ${link("getting more restroom trailer rental leads", "/resources/how-to-get-more-restroom-trailer-rental-leads")} for the practical side of this.`,
+      },
     ],
     infrastructureSystems: [
       {
@@ -317,6 +342,10 @@ const INDUSTRIES: Industry[] = [
           "Prompt follow-up that addresses delivery, power, and site-access questions early",
           "Clear confirmation and reminder communication ahead of the event date",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `This is the same kind of system Rental Growth Systems built with ${link("Old Pueblo Restroom Trailers", "/system/part-1")} in Tucson, Arizona — see the walkthrough for what that actually looked like in practice.`,
       },
     ],
     customerValueSystems: [
@@ -341,7 +370,10 @@ const INDUSTRIES: Industry[] = [
       description:
         "Restroom trailer companies can also be listed on Portable Toilet Finder, a portable sanitation rental directory operated by Rental Growth Systems. It puts your fleet in front of customers comparing options by location, alongside the acquisition systems above.",
     },
-    relatedResources: ["rental-company-speed-to-lead"],
+    relatedResources: [
+      "how-to-get-more-restroom-trailer-rental-leads",
+      "rental-company-speed-to-lead",
+    ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
     ctaCopy:
       "Let's talk about your restroom trailer business and how Rental Growth Systems can help you book more events.",
