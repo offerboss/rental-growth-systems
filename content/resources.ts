@@ -9,7 +9,7 @@
 // "[label](/relative-or-https://absolute-url)" — ContentBlocks turns that
 // into a real <a>, external links opening in a new tab automatically.
 
-import { PLATFORM_URLS } from "../app/lib/links";
+import { BOOKING_URL, PLATFORM_URLS } from "../app/lib/links";
 
 export type ResourceCategory =
   | "Customer Acquisition"
@@ -2008,10 +2008,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
   },
   {
     slug: "seo-for-portable-toilet-rental-companies",
-    title: "SEO for Portable Toilet Rental Companies: How to Rank in Google Maps and Local Search",
-    metaTitle: "SEO for Portable Toilet Rental Companies",
+    title: "Portable Toilet Rental SEO Services: How to Rank in Google Maps and Local Search",
+    metaTitle: "Portable Toilet Rental SEO Services",
     metaDescription:
-      "Learn how portable toilet rental companies can improve Google Maps and local search visibility using better service-area pages, reviews, content, links, and conversion systems.",
+      "Portable toilet rental SEO services and strategies to rank in Google Maps and local search — plus how Rental Growth Systems turns that visibility into booked rentals.",
     excerpt:
       "What actually helps a portable toilet rental company show up in Google Maps and local search — and why no single tactic does it alone.",
     category: "Customer Acquisition",
@@ -2037,8 +2037,29 @@ const RESOURCE_INPUTS: ResourceInput[] = [
         type: "paragraph",
         text: `None of these work especially well in isolation. A five-star Google profile attached to a thin, generic website won't hold a ranking, and a well-built website with no reviews and an abandoned Business Profile won't show up in the map pack at all. Companies that rank consistently for searches like "portable toilet rental near me" or "porta potty rental [city]" usually have most of these pieces working together.`,
       },
+      {
+        type: "paragraph",
+        text: "Some companies handle this in-house; others look for portable toilet SEO services or an agency that already understands the category instead of a generalist. Either way, the fundamentals below are what actually move the needle.",
+      },
     ],
     sections: [
+      {
+        heading: "How Rental Growth Systems Helps Portable Toilet Rental Companies With SEO",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Everything in this guide is genuinely useful whether or not you ever work with us — it's also, in large part, what Rental Growth Systems actually builds for portable toilet rental companies: a complete Google Business Profile, real service-area pages for construction and event use cases, a working review system, directory visibility, and the follow-up systems that turn that visibility into booked rentals instead of missed calls.",
+          },
+          {
+            type: "paragraph",
+            text: `This is the same approach behind our ${link("Customer Acquisition Systems", "/solutions/customer-acquisition")}, applied specifically to the ${link("portable toilet rental industry", "/industries/portable-toilet-rental")} — visibility and conversion treated as one connected system, not two separate problems.`,
+          },
+          {
+            type: "paragraph",
+            text: `If it's useful to talk through what that could look like for your business, a ${link("Quick Fit Call", BOOKING_URL)} is a low-pressure way to find out.`,
+          },
+        ],
+      },
       {
         heading: "How Local Search Works for Portable Toilet Rental Companies",
         blocks: [
@@ -4393,6 +4414,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
             type: "paragraph",
             text: "The overlap is substantial — the same foundation of clear, accurate, well-structured information tends to support both at once, rather than requiring two separate efforts.",
           },
+          {
+            type: "paragraph",
+            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, and ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for how this plays out in each category specifically.`,
+          },
         ],
       },
       {
@@ -4508,10 +4533,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
   },
   {
     slug: "seo-for-event-rental-companies",
-    title: "SEO for Event Rental Companies: How to Rank in Google Maps and Local Search",
-    metaTitle: "SEO for Event Rental Companies",
+    title: "Event Rental SEO Services: How to Rank in Google Maps and Local Search",
+    metaTitle: "Event Rental SEO Services",
     metaDescription:
-      "Learn how event rental companies can improve Google Maps and local search visibility using better service pages, city pages, reviews, content, directories, and conversion systems.",
+      "Event rental SEO services and strategies to rank in Google Maps and local search — plus how Rental Growth Systems turns that visibility into booked events.",
     excerpt:
       "What actually helps an event rental company show up in Google Maps and local search — tents, tables, staging, and everything in between.",
     category: "Customer Acquisition",
@@ -4538,8 +4563,29 @@ const RESOURCE_INPUTS: ResourceInput[] = [
         type: "paragraph",
         text: `None of these work especially well alone. A beautifully photographed site with a thin Google Business Profile won't show up in the map pack. A complete profile attached to one generic "Event Rentals" page won't hold up in organic search either. Companies that rank consistently for searches like "tent rental near me" or "party rentals [city]" usually have most of these pieces working together.`,
       },
+      {
+        type: "paragraph",
+        text: "Some companies looking at this decide to build it in-house; others look for an event rental SEO agency or SEO services provider that already understands the category instead of a generalist. Either way, the fundamentals below are what actually move the needle.",
+      },
     ],
     sections: [
+      {
+        heading: "How Rental Growth Systems Helps Event Rental Companies With SEO",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "Everything in this guide is genuinely useful whether or not you ever work with us — it's also, in large part, what Rental Growth Systems actually builds for event rental companies: a complete Google Business Profile, real service and city pages, a working review system, directory visibility, and the follow-up systems that turn that visibility into booked events instead of missed calls.",
+          },
+          {
+            type: "paragraph",
+            text: `This is the same approach behind our ${link("Customer Acquisition Systems", "/solutions/customer-acquisition")}, applied specifically to the ${link("event rental industry", "/industries/event-rental")} — visibility and conversion treated as one connected system, not two separate problems.`,
+          },
+          {
+            type: "paragraph",
+            text: `If it's useful to talk through what that could look like for your business, a ${link("Quick Fit Call", BOOKING_URL)} is a low-pressure way to find out.`,
+          },
+        ],
+      },
       {
         heading: "How Local Search Works for Event Rental Companies",
         blocks: [
@@ -6855,6 +6901,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           {
             type: "paragraph",
             text: `This content also feeds AI-driven search and conversational tools, which pull from the same clear, specific information — see our guide on ${link("how rental companies can get found in AI search", "/resources/how-rental-companies-can-get-found-in-ai-search")} for more on that overlap.`,
+          },
+          {
+            type: "paragraph",
+            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, and ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for what this actually looks like in each category.`,
           },
           {
             type: "paragraph",
