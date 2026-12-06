@@ -4,6 +4,7 @@ import ClientTestimonial from "./components/ClientTestimonial";
 import ThreeSystems from "./components/ThreeSystems";
 import PlatformEcosystem from "./components/PlatformEcosystem";
 import PricingSection from "./components/PricingSection";
+import RentStuffShowcase from "./components/RentStuffShowcase";
 import CustomerJourney from "./components/CustomerJourney";
 import RentalSpecialization from "./components/RentalSpecialization";
 import FinalCTA from "./components/FinalCTA";
@@ -19,6 +20,7 @@ export default function Home() {
         <ThreeSystems />
         <PlatformEcosystem />
         <PricingSection />
+        <RentStuffShowcase />
         <CustomerJourney />
         <RentalSpecialization />
         <FinalCTA />

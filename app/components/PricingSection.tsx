@@ -21,15 +21,16 @@ const PLANS: PricingPlan[] = [
     priceSuffix: "/ month",
     billingNote: "Billed at $450 / quarter",
     description:
-      "Best for rental companies that want to claim featured visibility in one directory and install a simple follow-up system.",
+      "Best for rental companies looking to increase visibility, attract new customers and generate repeat business.",
     features: [
-      "Featured listing on 1 directory",
-      "Featured placement on relevant blogs and city pages",
-      "CRM lead pipeline",
-      "Speed-to-lead system",
-      "Review request system",
-      "Customer reactivation and referral campaign",
-      "First right of refusal on qualified local leads",
+      "Featured listing in 1 rental directory",
+      "Featured placement in local rental guides and city pages",
+      "Tap-to-call buttons on relevant articles and city pages",
+      "SEO backlinks to your website",
+      "First access to qualified local leads",
+      "RentStuff App for Repeat Rentals",
+      "Simplified customer rebooking",
+      "Cross-category referral revenue opportunities*",
     ],
     cta: "Secure Preferred Spot",
     href: PRICING_URLS.preferred,
@@ -39,16 +40,17 @@ const PLANS: PricingPlan[] = [
     price: "$300",
     priceSuffix: "/ month",
     billingNote: "Billed at $900 / quarter",
+    secondaryNote: "Smart Website & 24/7 Receptionist available at additional cost.",
     description:
-      "Best for rental companies that want broader visibility across two category-specific rental directories and expanded lead opportunities.",
+      "Best for rental companies ready to automate follow-up, convert more leads and build lasting customer relationships.",
     features: [
       "Everything in Preferred",
-      "Featured listing on 2 directories",
-      "Featured placement across 2 sites",
-      "SEO-friendly links to your website",
-      "Priority lead routing from relevant pages",
-      "Optional Smart Website with AI Agents",
-      "Optional AI Voice Receptionist",
+      "Featured placement across 2 directories",
+      "Customer & lead management system (CRM)",
+      "Instant lead follow-up automation",
+      "Automated Google review requests",
+      "Repeat business & referral campaigns",
+      "Optional Smart Website & 24/7 Receptionist",
     ],
     cta: "Secure Premium Spot",
     href: PRICING_URLS.premium,
@@ -61,15 +63,14 @@ const PLANS: PricingPlan[] = [
     billingNote: "Billed at $2,100 / quarter",
     secondaryNote: "Google ad spend is not included.",
     description:
-      "Best for rental companies that want directory visibility plus a managed Google Search lead engine.",
+      "Best for rental companies ready to accelerate growth with a fully managed customer acquisition system.",
     features: [
-      "Everything in Preferred and Premium",
+      "Everything in Premium",
       "Google Search campaign setup",
       "Monthly Google Ads management",
-      "High-intent local keyword targeting",
-      "Paid leads routed into the CRM",
-      "Advanced contact management",
-      "Lead reporting system",
+      "Target customers actively searching for rentals",
+      "Conversion tracking and optimization",
+      "Lead tracking & marketing ROI reporting",
     ],
     cta: "Secure Growth Spot",
     href: PRICING_URLS.growth,
@@ -159,6 +160,13 @@ export default function PricingSection() {
             </article>
           ))}
         </div>
+
+        {/* RentStuff cross-category referral revenue is a planned feature, not yet
+            available — keep it clearly distinguished from live functionality. */}
+        <p className="mx-auto mt-6 max-w-2xl text-center text-xs text-gray-400">
+          *RentStuff cross-category referral revenue is a planned feature and is not yet
+          available.
+        </p>
 
         {/* Secondary booking path for visitors who want to talk before purchasing */}
         <div className="mx-auto mt-12 max-w-xl text-center">
