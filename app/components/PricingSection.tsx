@@ -1,4 +1,4 @@
-import { BOOKING_URL, PRICING_URLS } from "../lib/links";
+import { PRICING_URLS } from "../lib/links";
 
 type PricingPlan = {
   name: string;
@@ -30,7 +30,6 @@ const PLANS: PricingPlan[] = [
       "First access to qualified local leads",
       "RentStuff App for Repeat Rentals",
       "Simplified customer rebooking",
-      "Cross-category referral revenue opportunities*",
     ],
     cta: "Secure Preferred Spot",
     href: PRICING_URLS.preferred,
@@ -40,7 +39,6 @@ const PLANS: PricingPlan[] = [
     price: "$300",
     priceSuffix: "/ month",
     billingNote: "Billed at $900 / quarter",
-    secondaryNote: "Smart Website & 24/7 Receptionist available at additional cost.",
     description:
       "Best for rental companies ready to automate follow-up, convert more leads and build lasting customer relationships.",
     features: [
@@ -50,7 +48,7 @@ const PLANS: PricingPlan[] = [
       "Instant lead follow-up automation",
       "Automated Google review requests",
       "Repeat business & referral campaigns",
-      "Optional Smart Website & 24/7 Receptionist",
+      "Optional Smart Website & After-Hours Receptionist",
     ],
     cta: "Secure Premium Spot",
     href: PRICING_URLS.premium,
@@ -65,11 +63,12 @@ const PLANS: PricingPlan[] = [
     description:
       "Best for rental companies ready to accelerate growth with a fully managed customer acquisition system.",
     features: [
-      "Everything in Premium",
+      "Everything in Preferred and Premium",
       "Google Search campaign setup",
       "Monthly Google Ads management",
       "Target customers actively searching for rentals",
       "Conversion tracking and optimization",
+      "SEO and content management system",
       "Lead tracking & marketing ROI reporting",
     ],
     cta: "Secure Growth Spot",
@@ -94,7 +93,7 @@ function CheckIcon() {
 
 export default function PricingSection() {
   return (
-    <section className="bg-white py-20 sm:py-28" id="pricing">
+    <section className="bg-white pt-20 sm:pt-28" id="pricing">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Section header */}
         <div className="mx-auto max-w-2xl text-center">
@@ -159,30 +158,6 @@ export default function PricingSection() {
               </a>
             </article>
           ))}
-        </div>
-
-        {/* RentStuff cross-category referral revenue is a planned feature, not yet
-            available — keep it clearly distinguished from live functionality. */}
-        <p className="mx-auto mt-6 max-w-2xl text-center text-xs text-gray-400">
-          *RentStuff cross-category referral revenue is a planned feature and is not yet
-          available.
-        </p>
-
-        {/* Secondary booking path for visitors who want to talk before purchasing */}
-        <div className="mx-auto mt-12 max-w-xl text-center">
-          <h3 className="text-xl font-bold text-navy-900">Not Sure Which Partner Level Fits?</h3>
-          <p className="mt-2 text-base leading-relaxed text-gray-500">
-            Book a quick fit call and we&apos;ll help you figure out which option makes the most
-            sense for your rental business.
-          </p>
-          <div className="mt-5">
-            <a
-              href={BOOKING_URL}
-              className="inline-flex items-center justify-center rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white shadow-sm transition-all hover:bg-orange-600 hover:shadow-md active:scale-[0.98]"
-            >
-              Book a Quick Fit Call
-            </a>
-          </div>
         </div>
       </div>
     </section>

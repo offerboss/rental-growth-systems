@@ -67,7 +67,7 @@ const BENEFITS: Benefit[] = [
 
 export default function RentStuffShowcase() {
   return (
-    <section className="bg-white pb-20 pt-4 sm:pb-28 sm:pt-6">
+    <section className="bg-white pb-12 pt-5 sm:pb-16 sm:pt-7">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="overflow-hidden rounded-[2.5rem] border border-gray-200/70 bg-[#fdfbf9] shadow-[0_12px_32px_-16px_rgba(15,27,45,0.14)]">
           <div className="grid items-center gap-10 p-8 sm:p-10 md:grid-cols-5 md:gap-8 md:p-14 lg:p-16">
