@@ -12,29 +12,34 @@ import { solutions } from "../../../content/solutions";
 export type ContentPage = {
   /** URL segment, e.g. "porta-potty-rental-companies" */
   slug: string;
-  /** ISO date string for <lastmod>; omit to fall back to build time. */
+  /**
+   * YYYY-MM-DD for sitemap <lastmod>. Omit when the page has no verified
+   * content date — the sitemap then leaves <lastmod> off that URL.
+   */
   updatedAt?: string;
 };
 
 // Industry-specific landing pages, e.g. /industries/[slug]. Derived from the
 // industry content registry (content/industries.ts) so this never drifts out
-// of sync with what's actually published. Industries don't carry a date
-// field, so <lastmod> falls back to build time.
+// of sync with what's actually published.
 export const industryPages: ContentPage[] = industries.map((industry) => ({
   slug: industry.slug,
+  updatedAt: industry.contentUpdated,
 }));
 
 // Resource / article pages, e.g. /resources/[slug]. Derived from the resource
 // content registry (content/resources.ts) so this never drifts out of sync
-// with what's actually published.
+// with what's actually published. publishedDate is the fallback because every
+// article records when it was published; updatedDate overrides it after a
+// later substantive edit.
 export const resourcePages: ContentPage[] = resources.map((resource) => ({
   slug: resource.slug,
   updatedAt: resource.updatedDate ?? resource.publishedDate,
 }));
 
 // Solution pages, e.g. /solutions/[slug]. Derived from the solution content
-// registry (content/solutions.ts); no date field, so <lastmod> falls back to
-// build time.
+// registry (content/solutions.ts).
 export const solutionPages: ContentPage[] = solutions.map((solution) => ({
   slug: solution.slug,
+  updatedAt: solution.contentUpdated,
 }));

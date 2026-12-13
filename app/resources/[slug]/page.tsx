@@ -136,21 +136,25 @@ export default async function ResourceArticlePage(
 
             <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-gray-500">
               <span>By {resource.author}</span>
-              <span aria-hidden="true">•</span>
-              <span>
-                Published <time dateTime={resource.publishedDate}>{formatDate(resource.publishedDate)}</time>
+              <span className="inline-flex items-center gap-4">
+                <span aria-hidden="true">•</span>
+                <span>
+                  Published <time dateTime={resource.publishedDate}>{formatDate(resource.publishedDate)}</time>
+                </span>
               </span>
               {hasUpdate && (
-                <>
+                <span className="inline-flex items-center gap-4">
                   <span aria-hidden="true">•</span>
                   <span>
                     Updated{" "}
                     <time dateTime={resource.updatedDate}>{formatDate(resource.updatedDate as string)}</time>
                   </span>
-                </>
+                </span>
               )}
-              <span aria-hidden="true">•</span>
-              <span>{resource.readingTime}</span>
+              <span className="inline-flex items-center gap-4">
+                <span aria-hidden="true">•</span>
+                <span>{resource.readingTime}</span>
+              </span>
             </div>
 
             {/* Answer-first intro */}

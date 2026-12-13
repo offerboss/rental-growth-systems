@@ -29,6 +29,12 @@ export type SolutionFaqItem = {
 
 export type Solution = {
   slug: string;
+  /**
+   * YYYY-MM-DD of the last substantive copy change. Used only for sitemap
+   * <lastmod>. Update it when this page's copy changes; omit it if the
+   * date cannot be established. Never set it to the build date.
+   */
+  contentUpdated?: string;
   name: string;
   metaTitle: string;
   metaDescription: string;
@@ -66,6 +72,7 @@ const ALL_INDUSTRY_SLUGS = [
 const SOLUTIONS: Solution[] = [
   {
     slug: "customer-acquisition",
+    contentUpdated: "2026-09-22",
     name: "Customer Acquisition",
     metaTitle: "Customer Acquisition Systems for Rental Companies",
     metaDescription:
@@ -184,6 +191,7 @@ const SOLUTIONS: Solution[] = [
   },
   {
     slug: "digital-infrastructure",
+    contentUpdated: "2026-09-22",
     name: "Digital Infrastructure",
     metaTitle: "Digital Infrastructure Systems for Rental Companies",
     metaDescription:
@@ -296,6 +304,7 @@ const SOLUTIONS: Solution[] = [
   },
   {
     slug: "customer-value",
+    contentUpdated: "2026-09-22",
     name: "Customer Value",
     metaTitle: "Customer Value Systems for Rental Companies",
     metaDescription:
