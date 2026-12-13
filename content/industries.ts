@@ -24,6 +24,12 @@ export type RelatedPlatform = {
 
 export type Industry = {
   slug: string;
+  /**
+   * YYYY-MM-DD of the last substantive copy change. Used only for sitemap
+   * <lastmod>. Update it when this page's copy changes; omit it if the
+   * date cannot be established. Never set it to the build date.
+   */
+  contentUpdated?: string;
   name: string;
   metaTitle: string;
   metaDescription: string;
@@ -48,6 +54,7 @@ export type Industry = {
 const INDUSTRIES: Industry[] = [
   {
     slug: "dumpster-rental",
+    contentUpdated: "2026-12-05",
     name: "Dumpster Rental",
     metaTitle: "Dumpster Rental Marketing & Lead Generation",
     metaDescription:
@@ -159,6 +166,7 @@ const INDUSTRIES: Industry[] = [
   },
   {
     slug: "portable-toilet-rental",
+    contentUpdated: "2026-12-05",
     name: "Portable Toilet Rental",
     metaTitle: "Portable Toilet Rental Marketing & Lead Generation",
     metaDescription:
@@ -270,6 +278,7 @@ const INDUSTRIES: Industry[] = [
   },
   {
     slug: "restroom-trailer-rental",
+    contentUpdated: "2026-12-05",
     name: "Restroom Trailer Rental",
     metaTitle: "Restroom Trailer Rental Marketing",
     metaDescription:
@@ -380,6 +389,7 @@ const INDUSTRIES: Industry[] = [
   },
   {
     slug: "event-rental",
+    contentUpdated: "2026-12-13",
     name: "Event Rental",
     metaTitle: "Growth Systems for Event Rental Companies",
     metaDescription:
@@ -434,6 +444,10 @@ const INDUSTRIES: Industry[] = [
           "Clear presentation of package options for common event types",
         ],
       },
+      {
+        type: "paragraph",
+        text: `See our guide on ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for how local search visibility works for tents, tables, and other event rentals.`,
+      },
     ],
     infrastructureSystems: [
       {
@@ -472,13 +486,17 @@ const INDUSTRIES: Industry[] = [
       description:
         "Event Rental Finder is an event rental directory operated by Rental Growth Systems. Listed companies show up in front of customers already comparing rental options for their event — a complement to the acquisition systems above, not a replacement for them.",
     },
-    relatedResources: ["rental-company-speed-to-lead"],
+    relatedResources: [
+      "seo-for-event-rental-companies",
+      "rental-company-speed-to-lead",
+    ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
     ctaCopy:
       "Let's talk about your event rental business and how Rental Growth Systems can help you book more events.",
   },
   {
     slug: "equipment-rental",
+    contentUpdated: "2026-09-28",
     name: "Equipment Rental",
     metaTitle: "Growth Systems for Equipment Rental Companies",
     metaDescription:

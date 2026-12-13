@@ -60,7 +60,11 @@ export type ResourceInput = {
   category: ResourceCategory;
   /** ISO date (YYYY-MM-DD). */
   publishedDate: string;
-  /** ISO date (YYYY-MM-DD); only shown when different from publishedDate. */
+  /**
+   * ISO date (YYYY-MM-DD) of the last substantive content change.
+   * Shown on the article when it differs from publishedDate. Sitemap
+   * <lastmod> uses this date, falling back to publishedDate when unset.
+   */
   updatedDate?: string;
   author: string;
   /**
@@ -98,6 +102,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Local search visibility, directory listings, and fast follow-up are what turn dumpster rental searches into booked jobs.",
     category: "Customer Acquisition",
     publishedDate: "2026-09-22",
+    updatedDate: "2026-12-13",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/dumpster-rental-leads.png",
@@ -122,7 +127,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       },
       {
         type: "paragraph",
-        text: `For the full picture of how acquisition, infrastructure, and customer value systems fit together for this industry, see our ${link("Dumpster Rental Growth Systems", "/industries/dumpster-rental")} page.`,
+        text: `For the full picture of how acquisition, infrastructure, and customer value systems fit together for this industry, see our ${link("dumpster rental marketing and lead generation services", "/industries/dumpster-rental")}.`,
       },
     ],
     sections: [
@@ -241,6 +246,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Event planners and construction site managers search differently — here's how to show up for both and turn inquiries into bookings.",
     category: "Customer Acquisition",
     publishedDate: "2026-09-22",
+    updatedDate: "2026-11-07",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/portable-toilet-rental-leads.png",
@@ -394,6 +400,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "In commoditized rental categories, the company that responds first often wins the job. Here's how to shorten your response time.",
     category: "Digital Infrastructure",
     publishedDate: "2026-09-22",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-speed-to-lead.png",
@@ -579,6 +586,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "What a CRM actually needs to do for a rental company — lead capture, pipeline visibility, follow-up automation, and reactivation — not which brand to buy.",
     category: "Digital Infrastructure",
     publishedDate: "2026-10-01",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-company-crm.png",
@@ -868,6 +876,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "More ad spend isn't always the answer — here's how rental companies create growth from the leads and customers they already have.",
     category: "Customer Value",
     publishedDate: "2026-10-01",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/grow-rental-business-without-more-ads.png",
@@ -1189,6 +1198,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "What actually helps a dumpster rental company show up in Google Maps and local search — and why no single tactic does it alone.",
     category: "Customer Acquisition",
     publishedDate: "2026-10-06",
+    updatedDate: "2026-12-13",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/dumpster-rental-seo.png",
@@ -1515,6 +1525,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           {
             type: "paragraph",
             text: `This is the same idea behind Rental Growth Systems' ${link("Customer Acquisition Systems", "/solutions/customer-acquisition")}: visibility and conversion working together, not treated as separate problems. For a closer look at the acquisition side specifically for this category, see our guide on ${link("getting more dumpster rental leads", "/resources/how-to-get-more-dumpster-rental-leads")}.`,
+          },
+          {
+            type: "paragraph",
+            text: `See our ${link("dumpster rental marketing and lead generation services", "/industries/dumpster-rental")} for how Rental Growth Systems applies this system to haulers.`,
           },
         ],
       },
@@ -2016,6 +2030,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "What actually helps a portable toilet rental company show up in Google Maps and local search — and why no single tactic does it alone.",
     category: "Customer Acquisition",
     publishedDate: "2026-10-17",
+    updatedDate: "2026-12-05",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/portable-toilet-rental-seo.png",
@@ -2398,6 +2413,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "A practical way to track customer history — and the follow-up, reactivation, and repeat-business system that actually puts it to use.",
     category: "Customer Value",
     publishedDate: "2026-10-17",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-customer-history.png",
@@ -2795,6 +2811,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Most rental companies don't have an unwillingness problem — they have a timing and consistency problem. Here's a simple system that fixes both.",
     category: "Customer Value",
     publishedDate: "2026-10-24",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-business-google-reviews.png",
@@ -3151,6 +3168,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "What a rental company's technology actually needs to do — and why the right stack is the one where the pieces share information, not the one with the most tools.",
     category: "Digital Infrastructure",
     publishedDate: "2026-10-24",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-business-tech-stack.png",
@@ -3636,6 +3654,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Most rental companies already have revenue sitting in their customer database. Here's how to turn past customers into relevant, well-timed repeat opportunities.",
     category: "Customer Value",
     publishedDate: "2026-10-31",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-customer-reactivation.png",
@@ -4085,6 +4104,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "AI search isn't a separate discipline from SEO — it's an extension of it. Here's what actually helps a rental company show up in ChatGPT, Google AI, and similar tools.",
     category: "Customer Acquisition",
     publishedDate: "2026-10-31",
+    updatedDate: "2026-12-05",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-company-ai-search.png",
@@ -4541,6 +4561,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "What actually helps an event rental company show up in Google Maps and local search — tents, tables, staging, and everything in between.",
     category: "Customer Acquisition",
     publishedDate: "2026-11-07",
+    updatedDate: "2026-12-05",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/event-rental-seo.png",
@@ -6164,6 +6185,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Not every workflow deserves automation. Here's a practical priority order for rental companies, from new-lead acknowledgment to internal task tracking.",
     category: "Digital Infrastructure",
     publishedDate: "2026-11-13",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-business-automation-workflows.png",
@@ -6793,6 +6815,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Getting more rental customers isn't about finding one magic channel — it's combining a few that capture demand, build trust, and convert what's already coming in.",
     category: "Customer Acquisition",
     publishedDate: "2026-11-20",
+    updatedDate: "2026-12-05",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-business-customer-growth.png",
@@ -7343,6 +7366,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Good follow-up isn't about bothering people more. It's making sure a good opportunity doesn't disappear because nobody knew what to do next.",
     category: "Digital Infrastructure",
     publishedDate: "2026-11-20",
+    updatedDate: "2026-11-23",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-lead-follow-up-system.png",
