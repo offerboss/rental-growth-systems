@@ -18,9 +18,8 @@ const STATIC_ROUTES: Array<{
   { path: "/", changeFrequency: "weekly", priority: 1, lastmod: "2026-12-06" },
   // 6366c88 (2026-09-22): hub copy and solution cards. Unchanged since.
   { path: "/solutions", changeFrequency: "monthly", priority: 0.9, lastmod: "2026-09-22" },
-  // 6366c88 (2026-09-22): hub copy and industry-card fields (name, subheadline).
-  // Later industry-detail rewrites do not change this index.
-  { path: "/industries", changeFrequency: "monthly", priority: 0.8, lastmod: "2026-09-22" },
+  // 2026-12-13: event and equipment card subheadlines. Cards show name and heroSubheadline.
+  { path: "/industries", changeFrequency: "monthly", priority: 0.8, lastmod: "2026-12-13" },
   // b8055ee (2026-12-05): event and portable-toilet SEO card titles.
   { path: "/resources", changeFrequency: "weekly", priority: 0.7, lastmod: "2026-12-05" },
   // abccd88 (2026-10-11): page introduced. Unchanged since.
