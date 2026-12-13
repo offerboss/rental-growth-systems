@@ -1190,10 +1190,10 @@ const RESOURCE_INPUTS: ResourceInput[] = [
   },
   {
     slug: "seo-for-dumpster-rental-companies",
-    title: "SEO for Dumpster Rental Companies: How to Rank in Google Maps and Local Search",
-    metaTitle: "SEO for Dumpster Rental Companies",
+    title: "Dumpster Rental SEO Services: How to Rank in Google Maps and Local Search",
+    metaTitle: "Dumpster Rental SEO Services",
     metaDescription:
-      "Learn how dumpster rental companies can improve Google Maps and local search visibility using better service-area pages, reviews, content, links, and conversion systems.",
+      "Dumpster rental SEO services and strategies to rank in Google Maps and local search — plus how Rental Growth Systems turns that visibility into booked rentals.",
     excerpt:
       "What actually helps a dumpster rental company show up in Google Maps and local search — and why no single tactic does it alone.",
     category: "Customer Acquisition",
@@ -1220,8 +1220,36 @@ const RESOURCE_INPUTS: ResourceInput[] = [
         type: "paragraph",
         text: `None of these work especially well in isolation. A five-star Google profile attached to a thin, generic website won't hold a ranking. A well-built website with no reviews and an abandoned Business Profile won't show up in the map pack at all. The companies that rank consistently for searches like "dumpster rental near me" or "20 yard dumpster rental [city]" usually have most of these pieces working together, not one trick done perfectly.`,
       },
+      {
+        type: "paragraph",
+        text: "Some owners do this themselves. Others look for dumpster rental SEO services from a company that already works with haulers, instead of a generalist agency. Either way, the fundamentals below are what actually move visibility.",
+      },
     ],
     sections: [
+      {
+        heading: "How Rental Growth Systems Helps Dumpster Rental Companies With SEO",
+        blocks: [
+          {
+            type: "paragraph",
+            text: "The steps in this guide are worth doing whether a company handles them in-house or wants help. Rental Growth Systems builds the visibility and customer-acquisition side for dumpster rental companies: local search, pages for the sizes and cities actually served, directory visibility, and a path from the search to a quote and a follow-up.",
+          },
+          {
+            type: "list",
+            style: "unordered",
+            items: [
+              "Local SEO — an accurate Google Business Profile, dumpster-size and service-area pages, and content about real project types. Companies that want that work managed use the SEO and content management system on the Growth Partner plan.",
+              "Directory visibility, including Rolloff Dumpster Finder, the roll-off directory Rental Growth Systems operates. Featured placement in one rental directory is part of Preferred Partner; Premium Partner includes featured placement across two directories.",
+              "SEO backlinks to the company website, and featured placement in local rental guides and city pages, included from Preferred Partner up.",
+              "Tap-to-call on relevant articles and city pages, included from Preferred Partner up. Quote-request forms are part of the customer acquisition systems Rental Growth Systems builds; the pricing page does not assign them to one partner plan.",
+              "A CRM, instant lead follow-up automation, automated Google review requests, and repeat-business and referral campaigns, included on Premium Partner and Growth Partner.",
+            ],
+          },
+          {
+            type: "paragraph",
+            text: `If it's useful to talk through what that could look like for your business, a ${link("Quick Fit Call", BOOKING_URL)} is a low-pressure way to find out.`,
+          },
+        ],
+      },
       {
         heading: "How Local Search Works for Dumpster Rental Companies",
         blocks: [
