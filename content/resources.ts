@@ -4104,7 +4104,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "AI search isn't a separate discipline from SEO — it's an extension of it. Here's what actually helps a rental company show up in ChatGPT, Google AI, and similar tools.",
     category: "Customer Acquisition",
     publishedDate: "2026-10-31",
-    updatedDate: "2026-12-05",
+    updatedDate: "2026-12-13",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-company-ai-search.png",
@@ -4436,7 +4436,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           },
           {
             type: "paragraph",
-            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, and ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for how this plays out in each category specifically.`,
+            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, ${link("event rental SEO", "/resources/seo-for-event-rental-companies")}, and ${link("construction equipment rental SEO", "/resources/seo-for-construction-equipment-rental-companies")} for how this plays out in each category specifically.`,
           },
         ],
       },
@@ -4975,6 +4975,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "SEO, Google Ads, directories, reviews, referrals, outbound, and repeat business all solve different problems — here's how to decide where a rental company's budget and attention should go.",
     category: "Customer Acquisition",
     publishedDate: "2026-11-07",
+    updatedDate: "2026-12-13",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-company-marketing-channels.png",
@@ -5083,7 +5084,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           },
           {
             type: "paragraph",
-            text: `SEO tends to work best for companies planning to be around for years, not weeks. See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, and ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for more detail.`,
+            text: `SEO tends to work best for companies planning to be around for years, not weeks. See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, ${link("event rental SEO", "/resources/seo-for-event-rental-companies")}, and ${link("construction equipment rental SEO", "/resources/seo-for-construction-equipment-rental-companies")} for more detail.`,
           },
         ],
       },
@@ -6815,7 +6816,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "Getting more rental customers isn't about finding one magic channel — it's combining a few that capture demand, build trust, and convert what's already coming in.",
     category: "Customer Acquisition",
     publishedDate: "2026-11-20",
-    updatedDate: "2026-12-05",
+    updatedDate: "2026-12-13",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-business-customer-growth.png",
@@ -6927,7 +6928,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           },
           {
             type: "paragraph",
-            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, and ${link("event rental SEO", "/resources/seo-for-event-rental-companies")} for what this actually looks like in each category.`,
+            text: `See our category-specific guides on ${link("dumpster rental SEO", "/resources/seo-for-dumpster-rental-companies")}, ${link("portable toilet rental SEO", "/resources/seo-for-portable-toilet-rental-companies")}, ${link("event rental SEO", "/resources/seo-for-event-rental-companies")}, and ${link("construction equipment rental SEO", "/resources/seo-for-construction-equipment-rental-companies")} for what this actually looks like in each category.`,
           },
           {
             type: "paragraph",

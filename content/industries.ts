@@ -391,49 +391,49 @@ const INDUSTRIES: Industry[] = [
     slug: "event-rental",
     contentUpdated: "2026-12-13",
     name: "Event Rental",
-    metaTitle: "Growth Systems for Event Rental Companies",
+    metaTitle: "Event Rental Marketing & Lead Generation",
     metaDescription:
-      "Rental Growth Systems helps event rental companies acquire more customers, streamline bundled quoting, and turn events into repeat referral relationships.",
-    heroHeadline: "Growth Systems for Event Rental Companies",
+      "Event rental marketing and lead generation — get found for weddings and parties, follow up on inquiries faster, and build repeat planner relationships.",
+    heroHeadline: "Marketing and Lead Generation for Event Rental Companies",
     heroSubheadline:
-      "Rental Growth Systems helps event rental companies acquire more customers during the busiest planning windows, streamline bundled quoting, and turn one event into a lasting referral relationship.",
+      "Rental Growth Systems helps party and event rental companies get found for weddings and local events, capture inquiries before the quote window closes, and turn one booking into repeat planner relationships.",
     intro: [
       {
         type: "paragraph",
-        text: "Event rental is a referral-and-repeat business built on top of a short, competitive quoting window. Rental Growth Systems helps event rental companies show up earlier in the planning process and respond fast enough to win the comparison-shopping moment.",
+        text: "Party and event rental is won in a short quoting window, usually after a planner has spent weeks comparing tents, tables, and packages. Rental Growth Systems builds marketing and lead generation for event rental companies: local search while that research is happening, a quote path that can handle a bundled order, follow-up while several vendors are still being compared, and the review and retention work that brings planners and venues back. The work is specific to this category — wedding and party demand, seasonal booking, and repeat relationships with the people who send the next event.",
       },
     ],
     challenges: [
       {
         title: "Long Planning Cycles, Compressed Decision Windows",
         description:
-          "Many event customers research for weeks but request quotes from several vendors in the same short window once they're ready to book.",
+          "Wedding and event customers often research for weeks, then request quotes from several rental companies in the same short window once they are ready to book.",
       },
       {
         title: "Highly Seasonal, Weather-Sensitive Demand",
         description:
-          "Wedding and event season concentrates demand into a few months, and weather-driven last-minute requests add unpredictable spikes on top of that.",
+          "Wedding and party season concentrates bookings into a few months, and weather-driven last-minute requests add spikes on top of that. Quieter months depend on early reservations and past customers, not on a fresh campaign.",
       },
       {
         title: "Bundled, Custom Quotes",
         description:
-          "Orders typically combine several product categories — tents, tables, linens, and more — so a generic single-item quote form often undersells what a company can actually provide.",
+          "Orders typically combine several categories — tents, tables, linens, and more — so a single-item quote form undersells what the company can actually provide.",
       },
       {
         title: "Vendor Comparison Is the Norm",
         description:
-          "Event planners routinely request quotes from multiple rental companies for the same event, so the speed and clarity of the first response carries outsized weight.",
+          "Planners routinely price the same event with more than one rental company, so the speed and clarity of the first response carries outsized weight.",
       },
       {
-        title: "Referral-Driven Repeat Business",
+        title: "Repeat Planners, Venues, and Reviews",
         description:
-          "Planners, venues, and caterers who have a good experience become repeat referral sources, but only if there's a system for staying in touch after the event.",
+          "Planners, venues, and caterers who had a good event become the next season's bookings, but only if someone asks for the review and stays in touch after the load-out.",
       },
     ],
     acquisitionSystems: [
       {
         type: "paragraph",
-        text: "Event rental customers typically request quotes from several vendors in a short window once they're ready to book, so acquisition depends on being visible earlier in the planning process and responsive once the comparison shopping starts.",
+        text: "For event rental, acquisition means showing up while a planner is still researching tents, tables, or a party package in a specific city, then giving them an obvious way to request a quote for the whole order.",
       },
       {
         type: "list",
@@ -441,7 +441,7 @@ const INDUSTRIES: Industry[] = [
         items: [
           "Local search and directory visibility for tents, tables, and other core categories",
           "Quote requests that can handle a bundled, multi-item order rather than a single-product form",
-          "Clear presentation of package options for common event types",
+          "Clear presentation of package options for common event types, including weddings and parties",
         ],
       },
       {
@@ -452,31 +452,40 @@ const INDUSTRIES: Industry[] = [
     infrastructureSystems: [
       {
         type: "paragraph",
-        text: "Because orders are often custom and bundled, the infrastructure that matters most is what helps a team assemble an accurate quote quickly instead of manually pricing every combination from scratch.",
+        text: "Because orders are custom and bundled, the infrastructure that matters is what helps a team price a common package quickly and reply while the planner is still comparing vendors.",
       },
       {
         type: "list",
         style: "unordered",
         items: [
-          "Streamlined quoting for common package combinations",
-          "Fast follow-up during the comparison-shopping window",
-          "A shared system for tracking event dates, delivery windows, and setup requirements",
+          "Streamlined quoting for common package combinations, so a tent-and-tables quote is not rebuilt from scratch each time",
+          "Text and email follow-up when a new inquiry comes in during a delivery or setup and nobody can answer live",
+          "A shared record of event dates, delivery windows, and setup requirements, so the quote and the job are not tracked in separate inboxes",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `In practice, this is a CRM with quote templates and automated follow-up for new inquiries. See our guide on ${link("rental company speed-to-lead", "/resources/rental-company-speed-to-lead")} for why the first reply usually decides the comparison.`,
       },
     ],
     customerValueSystems: [
       {
         type: "paragraph",
-        text: "Event rental businesses depend heavily on referrals from planners, venues, and caterers, so the highest-value system is often the one that keeps those relationships active between events.",
+        text: "Repeat event business usually comes from planners, venues, and customers who already had a good event. The work after the load-out is what turns that into the next booking.",
       },
       {
         type: "list",
         style: "unordered",
         items: [
-          "Post-event review requests",
-          "Ongoing outreach to venues and planners who've referred business before",
-          "Simple tracking of which referral relationships are worth investing more time in",
+          "Review requests right after a successful event, while the job is still fresh",
+          "Outreach to venues and planners between seasons, before their next event is already being quoted",
+          "A simple record of which referral relationships send repeat bookings",
+          "Reactivation of past event customers ahead of the next booking season",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `See our guide on ${link("getting more Google reviews", "/resources/how-to-get-more-google-reviews-for-a-rental-business")} for the practical side of asking after a successful event.`,
       },
     ],
     relatedPlatform: {
@@ -489,6 +498,7 @@ const INDUSTRIES: Industry[] = [
     relatedResources: [
       "seo-for-event-rental-companies",
       "rental-company-speed-to-lead",
+      "how-to-get-more-google-reviews-for-a-rental-business",
     ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
     ctaCopy:
@@ -496,90 +506,103 @@ const INDUSTRIES: Industry[] = [
   },
   {
     slug: "equipment-rental",
-    contentUpdated: "2026-09-28",
+    contentUpdated: "2026-12-13",
     name: "Equipment Rental",
-    metaTitle: "Growth Systems for Equipment Rental Companies",
+    metaTitle: "Equipment Rental Marketing & Lead Generation",
     metaDescription:
-      "Rental Growth Systems helps equipment rental companies acquire more contractor and job-site customers and build faster quoting and follow-up systems.",
-    heroHeadline: "Growth Systems for Equipment Rental Companies",
+      "Equipment rental marketing and lead generation — show up for the machines contractors search, quote faster, and keep repeat job-site accounts.",
+    heroHeadline: "Marketing and Lead Generation for Equipment Rental Companies",
     heroSubheadline:
-      "Rental Growth Systems helps equipment rental companies acquire more contractor and job-site customers, confirm availability and quotes faster, and build stronger repeat relationships with the accounts that drive the most volume.",
+      "Rental Growth Systems helps construction and equipment rental companies get found for specific machines and broader categories, turn quote requests into booked rentals, and keep repeat contractor accounts active between projects.",
     intro: [
       {
         type: "paragraph",
-        text: "Equipment rental runs on repeat contractor relationships and time-sensitive availability questions. Rental Growth Systems helps equipment rental companies stay visible for both specific and general searches, and follow up fast enough to keep job sites — and repeat accounts — on schedule.",
+        text: "Equipment rental is a contractor business with a search problem. Some customers look up a specific machine, others search the category, and most of them need a date and a price before the job site moves on. Rental Growth Systems builds marketing and lead generation for equipment rental companies around that: local search, quote capture, follow-up, and reactivation of the accounts that rent again. The work is specific to this category — contractor acquisition, equipment-category search, and repeat job-site relationships.",
       },
     ],
     challenges: [
       {
         title: "Contractor Relationships Drive Volume",
         description:
-          "A large share of demand comes from a relatively small number of repeat contractor and job-site accounts, making account-level relationships more important than one-off transactions.",
+          "A large share of demand comes from a relatively small number of repeat contractor and job-site accounts, so those relationships matter more than one-off transactions.",
       },
       {
         title: "Availability and Scheduling Complexity",
         description:
-          "Customers need to know what's available and when, often for specific date ranges tied to a project schedule, which a static price list doesn't answer.",
+          "Contractors need to know what is available and when, often for a date range tied to a project schedule. A static price list does not answer that.",
       },
       {
         title: "Higher-Stakes Quote Accuracy",
         description:
-          "Equipment rentals often involve delivery logistics, operator requirements, and damage or insurance terms that need to be communicated clearly during the quote, not discovered after booking.",
+          "Equipment rentals often involve delivery, operator requirements, and damage or insurance terms that need to be clear in the quote, not discovered after the equipment is booked.",
       },
       {
         title: "Job-Site Timing Pressure",
         description:
-          "Equipment is frequently needed to keep a project on schedule, so slow responses risk losing jobs to whichever company can confirm availability fastest.",
+          "Equipment is frequently needed to keep a project on schedule, so a slow reply loses the job to whichever company confirms first.",
       },
       {
         title: "Broad, Fragmented Search Behavior",
         description:
-          "Customers search by specific equipment type and by general category, so visibility depends on covering both specific machine names and broader category terms.",
+          "Customers search by specific equipment type and by general category, so local visibility has to cover both the machine name and the broader category.",
       },
     ],
     acquisitionSystems: [
       {
         type: "paragraph",
-        text: "Equipment rental customers search both by specific machine type and by broader category, and much of the highest-value demand comes from repeat contractor accounts rather than one-off searches.",
+        text: "For equipment rental, acquisition is showing up for both the specific machine and the broader category, then making the quote request obvious for a contractor who already knows the dates.",
       },
       {
         type: "list",
         style: "unordered",
         items: [
-          "Visibility for both specific equipment names and general category searches",
-          "Clear presentation of availability by date range",
-          "A quoting process that accounts for delivery, operator needs, and rental length",
+          "Local search visibility by equipment category and by specific machine",
+          "Directory presence where contractors already compare construction rental options",
+          "A quoting process that accounts for delivery, operator needs, rental length, and the requested dates",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `See our guide on ${link("construction equipment rental SEO", "/resources/seo-for-construction-equipment-rental-companies")} for how local search works across equipment categories and specific machines.`,
       },
     ],
     infrastructureSystems: [
       {
         type: "paragraph",
-        text: "Because equipment is often needed to keep a job site on schedule, the systems that matter most are the ones that confirm availability and terms quickly and clearly.",
+        text: "Because a contractor is often trying to keep a job on schedule, the systems that matter are the ones that log the inquiry, answer the date-range question, and follow up if the first reply does not land.",
       },
       {
         type: "list",
         style: "unordered",
         items: [
-          "Fast confirmation of availability for specific date ranges",
-          "Clear communication of delivery logistics and rental terms during the quote stage",
-          "A system for tracking which accounts rent recurring vs. one-time equipment",
+          "A CRM record for each quote request, so contractor accounts are not tracked in a shared inbox",
+          "Quote replies that cover availability for the requested dates, delivery, and rental terms in the same conversation",
+          "Follow-up on quotes that go quiet, and a record of which accounts rent repeatedly versus once",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `In practice, this is a CRM paired with quoting and automated follow-up. See our guide on ${link("rental company speed-to-lead", "/resources/rental-company-speed-to-lead")} for why that first response decides so many of these jobs.`,
       },
     ],
     customerValueSystems: [
       {
         type: "paragraph",
-        text: "With a relatively concentrated base of repeat contractor and job-site accounts, the biggest opportunity is usually deepening those existing relationships rather than only pursuing new customers.",
+        text: "A relatively small set of contractor and job-site accounts drives a lot of equipment rental volume. Staying in front of them between projects is often the highest-leverage marketing left to do.",
       },
       {
         type: "list",
         style: "unordered",
         items: [
           "Outreach timed to typical project cycles for repeat accounts",
-          "Simple tracking of account history and equipment preferences",
+          "Account history that records the equipment those contractors usually rent",
           "Review and referral requests from contractors who rent regularly",
+          "Reactivation when a good account goes quiet",
         ],
+      },
+      {
+        type: "paragraph",
+        text: `See our guide on ${link("customer reactivation for rental companies", "/resources/customer-reactivation-for-rental-companies")} for staying in front of contractor accounts between projects.`,
       },
     ],
     relatedPlatform: {
@@ -589,7 +612,11 @@ const INDUSTRIES: Industry[] = [
       description:
         "Construction Rental Finder is an equipment and construction rental directory operated by Rental Growth Systems. Listed companies show up in front of customers who are actively comparing construction rental options in their area — a complement to the acquisition systems above, not a replacement for them.",
     },
-    relatedResources: ["rental-company-speed-to-lead"],
+    relatedResources: [
+      "seo-for-construction-equipment-rental-companies",
+      "rental-company-speed-to-lead",
+      "customer-reactivation-for-rental-companies",
+    ],
     ctaHeadline: "Build the Systems Behind Your Next Stage of Growth",
     ctaCopy:
       "Let's talk about your equipment rental business and how Rental Growth Systems can help you book more jobs.",
