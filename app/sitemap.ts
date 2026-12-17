@@ -20,8 +20,8 @@ const STATIC_ROUTES: Array<{
   { path: "/solutions", changeFrequency: "monthly", priority: 0.9, lastmod: "2026-09-22" },
   // 2026-12-13: event and equipment card subheadlines. Cards show name and heroSubheadline.
   { path: "/industries", changeFrequency: "monthly", priority: 0.8, lastmod: "2026-12-13" },
-  // 2026-12-13: dumpster SEO article card title changed to "Dumpster Rental SEO Services…".
-  { path: "/resources", changeFrequency: "weekly", priority: 0.7, lastmod: "2026-12-13" },
+  // 2026-12-17: marketing-channels card reading time changed (15 min to 16 min).
+  { path: "/resources", changeFrequency: "weekly", priority: 0.7, lastmod: "2026-12-17" },
   // abccd88 (2026-10-11): page introduced. Unchanged since.
   { path: "/provider-network", changeFrequency: "monthly", priority: 0.7, lastmod: "2026-10-11" },
   { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.3, lastmod: "2026-10-11" },
