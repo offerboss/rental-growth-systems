@@ -5003,7 +5003,7 @@ const RESOURCE_INPUTS: ResourceInput[] = [
       "SEO, Google Ads, directories, reviews, referrals, outbound, and repeat business all solve different problems — here's how to decide where a rental company's budget and attention should go.",
     category: "Customer Acquisition",
     publishedDate: "2026-11-07",
-    updatedDate: "2026-12-13",
+    updatedDate: "2026-12-17",
     author: "Rental Growth Systems Team",
     heroImage: {
       src: "/images/rental-company-marketing-channels.png",
@@ -5182,6 +5182,18 @@ const RESOURCE_INPUTS: ResourceInput[] = [
           {
             type: "paragraph",
             text: "Google Ads can create leads quickly. It can also create invoices quickly. It works best when a company can respond to a new lead fast and can see, lead by lead, which ones actually turned into a booked rental.",
+          },
+          {
+            type: "paragraph",
+            text: "Paid search makes sense when a rental company can answer a new lead quickly, knows the area it actually serves, and wants demand while organic rankings are still building. It complements SEO and directory listings. Those can keep working without a cost per click. An ad stops when the spend stops. A directory listing is a placement, not an ongoing managed search campaign.",
+          },
+          {
+            type: "paragraph",
+            text: "A click is not a booked rental. Conversion tracking — calls and quote requests tied back to the campaign — and follow-up after the inquiry are what make the spend readable. Without them, the invoice arrives and the company still cannot tell which searches produced a job.",
+          },
+          {
+            type: "paragraph",
+            text: `Rental Growth Systems manages Google Ads on the Growth Partner plan only: Google Search campaign setup, monthly management, targeting people actively searching for rentals, conversion tracking and optimization, and lead tracking with marketing ROI reporting. Google ad spend is not included. Preferred Partner and Premium Partner do not include Google Ads management. CRM and instant lead follow-up automation, which matter once an ad produces a lead, are included on Premium Partner and on Growth Partner. The same customer-acquisition question shows up for ${link("dumpster rental companies", "/industries/dumpster-rental")} and ${link("portable toilet rental companies", "/industries/portable-toilet-rental")}.`,
           },
         ],
       },

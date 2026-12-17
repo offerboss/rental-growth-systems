@@ -128,6 +128,19 @@ export default async function IndustryPage(props: PageProps<"/industries/[slug]"
           </div>
         </section>
 
+        {industry.paidSearch && (
+          <section className="border-t border-gray-200 bg-white pb-16 sm:pb-20" id="google-ads">
+            <div className="mx-auto max-w-3xl px-4 pt-16 sm:px-6 sm:pt-20 lg:px-8">
+              <h2 className="text-2xl font-bold tracking-tight text-navy-900 sm:text-3xl">
+                {industry.paidSearch.heading}
+              </h2>
+              <div className="mt-6">
+                <ContentBlocks blocks={industry.paidSearch.blocks} />
+              </div>
+            </div>
+          </section>
+        )}
+
         {/* Related RGS platform + related resources */}
         {(industry.relatedPlatform || relatedResources.length > 0) && (
           <section className="bg-gray-50 py-16 sm:py-20">

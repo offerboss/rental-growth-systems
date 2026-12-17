@@ -44,6 +44,8 @@ export type Industry = {
   infrastructureSystems: ContentBlock[];
   /** Body content under the "Make Every Customer Worth More" pillar. */
   customerValueSystems: ContentBlock[];
+  /** Optional paid-search section. Omit on pages that do not discuss Google Ads. */
+  paidSearch?: { heading: string; blocks: ContentBlock[] };
   relatedPlatform?: RelatedPlatform;
   /** Resource slugs, resolved via getRelatedResourcesForIndustry(). */
   relatedResources: string[];
@@ -54,7 +56,7 @@ export type Industry = {
 const INDUSTRIES: Industry[] = [
   {
     slug: "dumpster-rental",
-    contentUpdated: "2026-12-05",
+    contentUpdated: "2026-12-17",
     name: "Dumpster Rental",
     metaTitle: "Dumpster Rental Marketing & Lead Generation",
     metaDescription:
@@ -148,6 +150,35 @@ const INDUSTRIES: Industry[] = [
         ],
       },
     ],
+    paidSearch: {
+      heading: "Google Ads for Dumpster Rental Companies",
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Some dumpster searches are a homeowner who needs a container this weekend. Others are a contractor pricing a job site. Google Ads can put a hauler in front of those searches in the cities they actually deliver to, while organic rankings are still building. The dumpster rental SEO guide linked above covers the unpaid side of showing up.",
+        },
+        {
+          type: "list",
+          style: "unordered",
+          items: [
+            "Campaigns limited to the service area the company actually serves",
+            "Attention for size-specific searches, such as a 10-yard, 20-yard, or 30-yard dumpster, kept separate from broad category terms",
+            "Different handling for residential cleanout intent and contractor or construction intent",
+            "Regular review of the search terms that triggered the ads, so spend is not left on unrelated queries",
+            "Tracking that connects a click to a quote request or a phone call",
+            "Follow-up and qualification so a paid inquiry is answered while the customer is still comparing haulers",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Rental Growth Systems provides Google Ads management on the Growth Partner plan only: Google Search campaign setup, monthly management, targeting people actively searching for rentals, conversion tracking and optimization, and lead tracking with marketing ROI reporting. Google ad spend is not included. Preferred Partner and Premium Partner do not include Google Ads management. A directory listing is a placement, not a managed search campaign. CRM and instant lead follow-up automation, which matter once an ad produces a lead, are included on Premium Partner and on Growth Partner.",
+        },
+        {
+          type: "paragraph",
+          text: `For how paid search fits with SEO and directories, see ${link("which marketing channels work for rental companies", "/resources/best-marketing-channels-for-rental-companies")}.`,
+        },
+      ],
+    },
     relatedPlatform: {
       name: "Rolloff Dumpster Finder",
       status: "live",
@@ -166,7 +197,7 @@ const INDUSTRIES: Industry[] = [
   },
   {
     slug: "portable-toilet-rental",
-    contentUpdated: "2026-12-05",
+    contentUpdated: "2026-12-17",
     name: "Portable Toilet Rental",
     metaTitle: "Portable Toilet Rental Marketing & Lead Generation",
     metaDescription:
@@ -260,6 +291,34 @@ const INDUSTRIES: Industry[] = [
         ],
       },
     ],
+    paidSearch: {
+      heading: "Google Ads for Portable Toilet and Restroom Trailer Rentals",
+      blocks: [
+        {
+          type: "paragraph",
+          text: "Google Ads helps a portable toilet or restroom trailer company reach people who are already searching for a rental. That includes a construction manager who needs units on a site this week and an event customer comparing weekend delivery. It is a way to show up in those searches inside a real service area, alongside the organic and directory work above, not a substitute for them.",
+        },
+        {
+          type: "list",
+          style: "unordered",
+          items: [
+            "Local search campaigns limited to the cities and radius the company actually serves",
+            "Separate attention for construction searches and event or wedding searches, including restroom trailer inquiries, because those customers are not shopping for the same job",
+            "Keywords tied to a specific rental need, rather than broad terms that pull in unrelated clicks",
+            "Conversion tracking so a click can be tied to a call or a quote request",
+            "A look at lead quality, not just click volume, and follow-up while the customer is still comparing companies",
+          ],
+        },
+        {
+          type: "paragraph",
+          text: "Rental Growth Systems provides Google Ads management on the Growth Partner plan only: Google Search campaign setup, monthly management, targeting people actively searching for rentals, conversion tracking and optimization, and lead tracking with marketing ROI reporting. Google ad spend is not included. Preferred Partner and Premium Partner do not include Google Ads management. A directory listing is a placement, not a managed search campaign. CRM and instant lead follow-up automation, which matter once an ad produces a lead, are included on Premium Partner and on Growth Partner.",
+        },
+        {
+          type: "paragraph",
+          text: `For how paid search fits with SEO and directories, see ${link("which marketing channels work for rental companies", "/resources/best-marketing-channels-for-rental-companies")}.`,
+        },
+      ],
+    },
     relatedPlatform: {
       name: "Portable Toilet Finder",
       status: "live",
