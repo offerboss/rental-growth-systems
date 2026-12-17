@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import WhatIsRgs from "./components/WhatIsRgs";
 import ClientTestimonial from "./components/ClientTestimonial";
 import ThreeSystems from "./components/ThreeSystems";
 import PlatformEcosystem from "./components/PlatformEcosystem";
@@ -17,6 +18,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <WhatIsRgs />
         <ClientTestimonial />
         <ThreeSystems />
         <PlatformEcosystem />

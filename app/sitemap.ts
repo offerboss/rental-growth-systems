@@ -14,10 +14,10 @@ const STATIC_ROUTES: Array<{
   priority: number;
   lastmod?: string;
 }> = [
-  // a4d3f18 (2026-12-06): pricing copy and homepage section order.
-  { path: "/", changeFrequency: "weekly", priority: 1, lastmod: "2026-12-06" },
-  // 6366c88 (2026-09-22): hub copy and solution cards. Unchanged since.
-  { path: "/solutions", changeFrequency: "monthly", priority: 0.9, lastmod: "2026-09-22" },
+  // 2026-12-17: homepage definition, directory coverage, and RentStuff status.
+  { path: "/", changeFrequency: "weekly", priority: 1, lastmod: "2026-12-17" },
+  // 2026-12-17: solutions hub explanations for the three systems.
+  { path: "/solutions", changeFrequency: "monthly", priority: 0.9, lastmod: "2026-12-17" },
   // 2026-12-13: event and equipment card subheadlines. Cards show name and heroSubheadline.
   { path: "/industries", changeFrequency: "monthly", priority: 0.8, lastmod: "2026-12-13" },
   // 2026-12-17: marketing-channels card reading time changed (15 min to 16 min).

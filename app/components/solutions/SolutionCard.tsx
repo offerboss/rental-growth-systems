@@ -3,7 +3,13 @@ import Link from "next/link";
 import type { Solution } from "../../../content/solutions";
 import { getPillarBySolutionSlug } from "../pillars";
 
-export default function SolutionCard({ solution }: { solution: Solution }) {
+export default function SolutionCard({
+  solution,
+  summary,
+}: {
+  solution: Solution;
+  summary?: string;
+}) {
   const pillar = getPillarBySolutionSlug(solution.slug);
 
   return (
@@ -19,7 +25,7 @@ export default function SolutionCard({ solution }: { solution: Solution }) {
         </Link>
       </h3>
       <p className="mt-4 flex-1 text-base leading-relaxed text-gray-500">
-        {pillar?.copy ?? solution.heroSubheadline}
+        {summary ?? pillar?.copy ?? solution.heroSubheadline}
       </p>
       <Link
         href={`/solutions/${solution.slug}`}

@@ -15,7 +15,8 @@ const PLATFORMS = [
     name: "Portable Toilet Finder",
     href: PLATFORM_URLS.portableToiletFinder,
     status: "LIVE" as const,
-    description: "A dedicated directory for portable toilet rental companies.",
+    description:
+      "Portable toilet and restroom trailer rentals. Location pages cover Arizona, Colorado, Oklahoma, Texas, Utah, and Wyoming.",
     cta: "Visit Site",
     color: LIVE_STYLE,
     logo: { src: ptfLogo, scale: "scale-[1.15]" },
@@ -24,7 +25,8 @@ const PLATFORMS = [
     name: "Rolloff Dumpster Finder",
     href: PLATFORM_URLS.rolloffDumpsterFinder,
     status: "LIVE" as const,
-    description: "Connects customers with rolloff dumpster rental companies.",
+    description:
+      "Roll-off dumpster rentals. Location pages cover Arizona, Colorado, Oklahoma, Texas, Utah, and Wyoming.",
     cta: "Visit Site",
     color: LIVE_STYLE,
     logo: { src: rdfLogo, scale: "scale-[1.55] [filter:brightness(1.03)]" },
@@ -33,7 +35,8 @@ const PLATFORMS = [
     name: "Event Rental Finder",
     href: PLATFORM_URLS.eventRentalFinder,
     status: "LIVE" as const,
-    description: "A dedicated directory for event rental companies.",
+    description:
+      "Event rentals. Location pages are in Colorado, including Denver, Colorado Springs, Fort Collins, and Boulder.",
     cta: "Visit Site",
     color: LIVE_STYLE,
     logo: { src: erfLogo, scale: "scale-[1.28]" },
@@ -42,7 +45,8 @@ const PLATFORMS = [
     name: "Construction Rental Finder",
     href: PLATFORM_URLS.constructionRentalFinder,
     status: "LIVE" as const,
-    description: "A dedicated directory for construction rental companies.",
+    description:
+      "Construction equipment rentals. Location pages cover Arizona, Colorado, and Texas, including Phoenix, Denver, Dallas, Houston, and Austin.",
     cta: "Visit Site",
     color: LIVE_STYLE,
     logo: { src: crfLogo, scale: "scale-[1.2]" },
@@ -89,7 +93,7 @@ export default function PlatformEcosystem() {
             Powered by a Growing Rental Industry Ecosystem
           </h2>
           <p className="mt-4 text-lg text-gray-500">
-            Rental Growth Systems builds and operates these category-specific directories, connecting real customers with trusted rental companies.
+            Rental Growth Systems builds and operates these category-specific directories. Someone searching for a rental can compare companies there. A listing supports discovery. It is not an exclusive lead, a ranking guarantee, or placement in every city that has a page. Directory placement is separate from the managed SEO included on Growth Partner.
           </p>
         </div>
 
@@ -101,7 +105,7 @@ export default function PlatformEcosystem() {
               className="group flex flex-col items-center rounded-3xl border border-gray-200/70 bg-white p-7 text-center shadow-[0_12px_32px_-16px_rgba(15,27,45,0.18)] transition-shadow hover:shadow-[0_16px_40px_-16px_rgba(15,27,45,0.26)]"
             >
               {/* Brand mark — fixed-height slot keeps pills and CTAs aligned across cards */}
-              <div className="flex h-32 w-full items-center justify-center">
+              <div className="flex h-32 w-full items-center justify-center overflow-hidden">
                 <PlatformMark name={platform.name} logo={platform.logo} />
               </div>
 
