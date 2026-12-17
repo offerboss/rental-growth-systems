@@ -4,7 +4,7 @@
 // data builders (rather than components) makes them reusable from both
 // Server Components and plain functions like generateMetadata.
 
-import { DEFAULT_DESCRIPTION, SITE_NAME, SITE_URL } from "./site-config";
+import { SITE_NAME, SITE_URL, WHAT_IS_RGS } from "./site-config";
 
 type JsonLdValue =
   | string
@@ -21,9 +21,14 @@ export function organizationJsonLd(): JsonLdObject {
     "@type": "Organization",
     name: SITE_NAME,
     url: SITE_URL,
-    // States the entity relationship plainly: RGS builds these three kinds
-    // of systems, specifically for rental companies.
-    description: DEFAULT_DESCRIPTION,
+    logo: `${SITE_URL}/images/rental_growth_systems_logo_transparent.png`,
+    description: WHAT_IS_RGS.join(" "),
+    knowsAbout: [
+      "Rental company marketing",
+      "Rental directory listings",
+      "Customer acquisition for rental companies",
+      "CRM and follow-up for rental companies",
+    ],
   };
 }
 
@@ -33,6 +38,12 @@ export function websiteJsonLd(): JsonLdObject {
     "@type": "WebSite",
     name: SITE_NAME,
     url: SITE_URL,
+    description: WHAT_IS_RGS[0],
+    publisher: {
+      "@type": "Organization",
+      name: SITE_NAME,
+      url: SITE_URL,
+    },
   };
 }
 

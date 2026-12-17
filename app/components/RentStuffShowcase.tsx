@@ -59,8 +59,8 @@ const BENEFITS: Benefit[] = [
     icon: UsersIcon,
   },
   {
-    title: "Referral Revenue",
-    description: "Unlock cross-category opportunities through the network.",
+    title: "Cross-category referrals",
+    description: "Referral revenue across rental categories is planned for later releases. It is not available now.",
     icon: ShareIcon,
   },
 ];
@@ -82,8 +82,9 @@ export default function RentStuffShowcase() {
               </h2>
 
               <p className="mt-4 text-lg leading-relaxed text-gray-500">
-                Give your customers an easier way to rent from you again while opening the door
-                to future cross-category revenue through the RentStuff Network.
+                RentStuff is the app included with every partnership. A past customer can see a
+                previous rental and rent again from that same provider. It is not a launched
+                marketplace across rental categories.
               </p>
 
               <div className="mt-8 space-y-5">

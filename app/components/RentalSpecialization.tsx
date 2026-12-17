@@ -12,7 +12,7 @@ const POINTS = [
   {
     title: "Search Visibility",
     description:
-      "We put your business where high-intent customers are already searching — through SEO, directories, and local digital strategies.",
+      "Directory listings and local pages are where many rental customers start. Managed SEO is part of Growth Partner, not every plan.",
     icon: (
       <svg className="h-7 w-7 text-orange-500" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z" />
@@ -23,7 +23,7 @@ const POINTS = [
   {
     title: "Automation & Follow-Up",
     description:
-      "Automated quoting, SMS/email sequences, and AI-powered responses keep your pipeline moving without manual effort.",
+      "CRM and instant follow-up are included on Premium Partner and Growth Partner. They are not part of Preferred Partner alone.",
     icon: (
       <svg className="h-7 w-7 text-orange-500" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor">
         <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
