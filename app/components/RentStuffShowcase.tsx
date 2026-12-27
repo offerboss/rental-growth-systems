@@ -39,28 +39,50 @@ function ShareIcon({ className }: { className?: string }) {
   );
 }
 
-function RocketIcon({ className }: { className?: string }) {
+function ShieldCheckIcon({ className }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.63 8.39m5.96 5.98a14.926 14.926 0 0 1-5.84 2.58m0 0a6 6 0 0 1-7.38-5.84h4.8m2.58 5.84a14.927 14.927 0 0 1-2.58-5.84m0 0a14.98 14.98 0 0 1 12.12-6.16" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M12 3.25 19 6v5c0 5-3.5 8.5-7 9.75C8.5 19.5 5 16 5 11V6l7-2.75Z" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.25 11 14.25 15.25 9.5" />
+    </svg>
+  );
+}
+
+function DeviceIcon({ className }: { className?: string }) {
+  return (
+    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
+      <rect x="7" y="2.5" width="10" height="19" rx="2" />
+      <path strokeLinecap="round" d="M11 18.5h2" />
     </svg>
   );
 }
 
 const BENEFITS: Benefit[] = [
   {
-    title: "Repeat Rentals",
-    description: "Make it easy for past customers to book again.",
+    title: "Elevate Your Brand & Build Trust",
+    description:
+      "Give your business the professional presence of a major rental company and another compelling reason for customers to choose you over the competition.",
+    icon: ShieldCheckIcon,
+  },
+  {
+    title: "Put Your Business in Your Customers' Pockets",
+    description: "Give customers convenient access to your rental business right from their phone's home screen, long after their first rental.",
+    icon: DeviceIcon,
+  },
+  {
+    title: "Generate More Repeat Business",
+    description: "Make it easier for customers to rent from you again in just a few taps instead of returning to Google and shopping around for alternatives.",
     icon: RepeatIcon,
   },
   {
-    title: "Customer Retention",
-    description: "Stay connected beyond the first rental.",
+    title: "Strengthen Customer Loyalty",
+    description: "Build a lasting relationship with your customers and become their go-to rental partner, rather than just the company they rented from last time.",
     icon: UsersIcon,
   },
   {
-    title: "Cross-category referrals",
-    description: "Referral revenue across rental categories is planned for later releases. It is not available now.",
+    title: "Unlock New Revenue Opportunities",
+    description:
+      "Connect customers with additional rental categories through our growing rental network, with future opportunities to earn referral revenue on equipment you don't even own.",
     icon: ShareIcon,
   },
 ];
@@ -78,16 +100,17 @@ export default function RentStuffShowcase() {
               </span>
 
               <h2 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-navy-900 sm:text-4xl">
-                Turn One-Time Renters Into Repeat Customers.
+                Give Your Rental Business Its Own Branded App.
               </h2>
 
               <p className="mt-4 text-lg leading-relaxed text-gray-500">
-                RentStuff is the app included with every partnership. A past customer can see a
-                previous rental and rent again from that same provider. It is not a launched
-                marketplace across rental categories.
+                Stand out from local competitors, build customer confidence, and turn one-time
+                renters into repeat customers. RentStuff gives your rental business a personalized
+                mobile app experience featuring your brand — without the expense or complexity of
+                developing an app yourself.
               </p>
 
-              <div className="mt-8 space-y-5">
+              <div className="mt-8 space-y-4">
                 {BENEFITS.map((benefit) => (
                   <div key={benefit.title} className="flex items-start gap-4">
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange-50">
@@ -103,9 +126,12 @@ export default function RentStuffShowcase() {
                 ))}
               </div>
 
-              <p className="mt-8 flex items-center gap-2 text-sm italic text-gray-400">
-                <RocketIcon className="h-4 w-4 shrink-0 text-orange-400" />
-                <span>Referral revenue and additional network features are coming in future releases.</span>
+              <p className="mt-8 text-base font-bold text-navy-900">
+                Your brand. Your customers. Your competitive advantage.
+              </p>
+              <p className="mt-2 text-sm text-gray-400">
+                Powered by RentStuff — exclusively for Rental Growth Systems partners. Referral
+                commissions are planned for a future release.
               </p>
             </div>
 
