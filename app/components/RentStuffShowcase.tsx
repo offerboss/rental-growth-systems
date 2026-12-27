@@ -17,17 +17,6 @@ function RepeatIcon({ className }: { className?: string }) {
   );
 }
 
-function UsersIcon({ className }: { className?: string }) {
-  return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
-      <circle cx="9" cy="8" r="3" />
-      <path strokeLinecap="round" strokeLinejoin="round" d="M3.5 19a5.5 5.5 0 0 1 11 0" />
-      <circle cx="17" cy="9" r="2.4" />
-      <path strokeLinecap="round" strokeLinejoin="round" d="M15 19a4.2 4.2 0 0 1 6.5-3.5" />
-    </svg>
-  );
-}
-
 function ShareIcon({ className }: { className?: string }) {
   return (
     <svg className={className} fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" aria-hidden="true">
@@ -60,29 +49,22 @@ function DeviceIcon({ className }: { className?: string }) {
 const BENEFITS: Benefit[] = [
   {
     title: "Elevate Your Brand & Build Trust",
-    description:
-      "Give your business the professional presence of a major rental company and another compelling reason for customers to choose you over the competition.",
+    description: "Project the professionalism of a major rental company and stand out from local competitors.",
     icon: ShieldCheckIcon,
   },
   {
-    title: "Put Your Business in Your Customers' Pockets",
-    description: "Give customers convenient access to your rental business right from their phone's home screen, long after their first rental.",
+    title: "Stay in Your Customers' Pockets",
+    description: "Give customers direct access to your business from their phone's home screen.",
     icon: DeviceIcon,
   },
   {
-    title: "Generate More Repeat Business",
-    description: "Make it easier for customers to rent from you again in just a few taps instead of returning to Google and shopping around for alternatives.",
+    title: "Win More Repeat Rentals",
+    description: "Make renting from you again easier than searching Google for another provider.",
     icon: RepeatIcon,
   },
   {
-    title: "Strengthen Customer Loyalty",
-    description: "Build a lasting relationship with your customers and become their go-to rental partner, rather than just the company they rented from last time.",
-    icon: UsersIcon,
-  },
-  {
     title: "Unlock New Revenue Opportunities",
-    description:
-      "Connect customers with additional rental categories through our growing rental network, with future opportunities to earn referral revenue on equipment you don't even own.",
+    description: "Connect customers with complementary rentals, with future opportunities to earn referral revenue on equipment you don't own.",
     icon: ShareIcon,
   },
 ];
@@ -104,13 +86,12 @@ export default function RentStuffShowcase() {
               </h2>
 
               <p className="mt-4 text-lg leading-relaxed text-gray-500">
-                Stand out from local competitors, build customer confidence, and turn one-time
-                renters into repeat customers. RentStuff gives your rental business a personalized
-                mobile app experience featuring your brand — without the expense or complexity of
-                developing an app yourself.
+                Big-company technology for independent rental businesses. Build trust, stand out
+                from competitors, and generate more repeat business with a personalized mobile app
+                featuring your brand.
               </p>
 
-              <div className="mt-8 space-y-4">
+              <div className="mt-6 space-y-3">
                 {BENEFITS.map((benefit) => (
                   <div key={benefit.title} className="flex items-start gap-4">
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-orange-50">
@@ -126,12 +107,8 @@ export default function RentStuffShowcase() {
                 ))}
               </div>
 
-              <p className="mt-8 text-base font-bold text-navy-900">
+              <p className="mt-6 text-base font-bold text-navy-900">
                 Your brand. Your customers. Your competitive advantage.
-              </p>
-              <p className="mt-2 text-sm text-gray-400">
-                Powered by RentStuff — exclusively for Rental Growth Systems partners. Referral
-                commissions are planned for a future release.
               </p>
             </div>
 
