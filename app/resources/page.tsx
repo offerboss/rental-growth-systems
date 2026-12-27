@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import TrackedCta from "../components/TrackedCta";
 import Breadcrumbs from "../components/content/Breadcrumbs";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
@@ -67,6 +68,30 @@ export default function ResourcesPage() {
               {PAGE_TITLE}
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-gray-500">{PAGE_DESCRIPTION}</p>
+          </div>
+        </section>
+
+        {/* AI Search Revolution lead magnet promo */}
+        <section className="bg-white pb-12 sm:pb-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-navy-900 p-6 sm:flex-row sm:items-center sm:p-8">
+              <div>
+                <span className="inline-flex items-center rounded-full border border-orange-400/60 px-3 py-1 text-xs font-bold uppercase tracking-wider text-orange-300">
+                  Free Guide
+                </span>
+                <h2 className="mt-3 text-xl font-bold tracking-tight text-white sm:text-2xl">
+                  The AI Search Revolution: 7 Ways AI Is Changing How Customers Find Rental
+                  Businesses
+                </h2>
+              </div>
+              <TrackedCta
+                href="/ai-search-guide"
+                event="ai_guide_cta_click"
+                className="inline-flex shrink-0 items-center rounded-lg bg-orange-500 px-6 py-3 text-base font-semibold text-white shadow-sm transition-all hover:bg-orange-600 hover:shadow-md active:scale-[0.98]"
+              >
+                Get Your Free Guide
+              </TrackedCta>
+            </div>
           </div>
         </section>
 

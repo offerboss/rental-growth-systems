@@ -22,6 +22,8 @@ const STATIC_ROUTES: Array<{
   { path: "/industries", changeFrequency: "monthly", priority: 0.8, lastmod: "2026-12-13" },
   // 2026-12-17: marketing-channels card reading time changed (15 min to 16 min).
   { path: "/resources", changeFrequency: "weekly", priority: 0.7, lastmod: "2026-12-17" },
+  // 2026-12-26: page introduced (AI Search Revolution lead magnet).
+  { path: "/ai-search-guide", changeFrequency: "monthly", priority: 0.7, lastmod: "2026-12-26" },
   // abccd88 (2026-10-11): page introduced. Unchanged since.
   { path: "/provider-network", changeFrequency: "monthly", priority: 0.7, lastmod: "2026-10-11" },
   { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.3, lastmod: "2026-10-11" },

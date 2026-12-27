@@ -1,5 +1,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
+import AiGuidePromo from "./components/AiGuidePromo";
 import WhatIsRgs from "./components/WhatIsRgs";
 import ClientTestimonial from "./components/ClientTestimonial";
 import GrowthFramework from "./components/GrowthFramework";
@@ -18,6 +19,7 @@ export default function Home() {
       <Header />
       <main>
         <Hero />
+        <AiGuidePromo />
         <WhatIsRgs />
         <ClientTestimonial />
         <GrowthFramework />
