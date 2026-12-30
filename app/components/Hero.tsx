@@ -60,10 +60,10 @@ export default function Hero() {
                 Book a Quick Fit Call
               </a>
               <a
-                href="#how-it-works"
+                href="#what-we-build"
                 className="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white px-6 py-3 text-base font-semibold text-navy-900 transition-all hover:border-gray-400 hover:bg-gray-50 active:scale-[0.98]"
               >
-                See How It Works
+                Explore Our Growth Systems
               </a>
             </div>
 

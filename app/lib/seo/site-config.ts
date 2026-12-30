@@ -17,8 +17,9 @@ export const DEFAULT_DESCRIPTION =
 
 // Visible homepage definition. Organization JSON-LD uses the same sentences.
 export const WHAT_IS_RGS = [
-  "Rental Growth Systems is a rental-industry marketing and growth platform. It helps rental companies get found, generate inquiries, convert those inquiries into customers, and bring past customers back.",
-  "It combines directory exposure, customer acquisition systems, CRM and follow-up automation, and managed marketing on higher tiers. What is included depends on the membership tier. Preferred Partner includes directory placement. Premium Partner adds a CRM, instant lead follow-up, automated review requests, and repeat-business and referral campaigns. Growth Partner adds an SEO and content management system and Google Ads management. Google ad spend is not included in the Growth Partner fee.",
+  "Rental Growth Systems is a marketing and growth platform built exclusively for rental companies. We help rental businesses get found, generate more inquiries, convert those inquiries into paying customers, and turn one-time renters into long-term customers.",
+  "Our platform combines specialized rental directories, customer acquisition systems, intelligent automation, repeat-revenue strategies, and managed marketing services — giving rental businesses the infrastructure they need to grow.",
+  "Our solutions are available across three membership tiers, allowing rental companies to start where they are and scale as they grow.",
 ] as const;
 
 // Used as the default social share image until a dedicated OG asset exists.

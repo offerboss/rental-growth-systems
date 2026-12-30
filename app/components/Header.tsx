@@ -9,7 +9,6 @@ import rgsLogo from "../../public/images/rental_growth_systems_logo_transparent.
 const NAV_LINKS = [
   // Rooted at "/" so these still resolve to the homepage section when
   // clicked from any other route, not just a same-page hash jump.
-  { label: "How It Works", href: "/#how-it-works" },
   { label: "What We Build", href: "/#what-we-build" },
   { label: "Directories", href: "/#directories" },
   { label: "Pricing", href: "/#pricing" },

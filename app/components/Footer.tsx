@@ -4,7 +4,6 @@ import { BOOKING_URL, EXTERNAL_LINK_PROPS, PLATFORM_URLS } from "../lib/links";
 import rgsLogo from "../../public/images/rental_growth_systems_logo_transparent.png";
 
 const QUICK_LINKS = [
-  { label: "How It Works", href: "#how-it-works" },
   { label: "What We Build", href: "#what-we-build" },
   { label: "About", href: "#about" },
   { label: "Solutions", href: "/solutions" },
