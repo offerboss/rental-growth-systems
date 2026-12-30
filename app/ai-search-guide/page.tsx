@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import AiGuideLeadForm from "../components/ai-search-guide/AiGuideLeadForm";
-import GuideCoverMockup from "../components/ai-search-guide/GuideCoverMockup";
+import GuideCoverImage from "../components/ai-search-guide/GuideCoverImage";
 import Breadcrumbs from "../components/content/Breadcrumbs";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
@@ -85,7 +85,7 @@ export default function AiSearchGuidePage() {
                 </p>
 
                 <div className="mt-6 lg:hidden">
-                  <GuideCoverMockup size="md" />
+                  <GuideCoverImage size="heroMobile" />
                 </div>
 
                 <div id="get-guide" className="mt-8 scroll-mt-24">
@@ -94,7 +94,7 @@ export default function AiSearchGuidePage() {
               </div>
 
               <div className="hidden lg:col-span-2 lg:block">
-                <GuideCoverMockup size="lg" />
+                <GuideCoverImage size="heroDesktop" />
               </div>
             </div>
           </div>

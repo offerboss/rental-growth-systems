@@ -1,4 +1,4 @@
-import GuideCoverMockup from "./ai-search-guide/GuideCoverMockup";
+import GuideCoverImage from "./ai-search-guide/GuideCoverImage";
 import TrackedCta from "./TrackedCta";
 
 const BENEFITS = [
@@ -74,7 +74,7 @@ export default function AiGuidePromo() {
 
           {/* Right column — guide cover mockup (~40%) */}
           <div className="lg:col-span-2">
-            <GuideCoverMockup size="md" />
+            <GuideCoverImage size="promo" />
           </div>
         </div>
       </div>
