@@ -10,7 +10,10 @@ const BENEFITS = [
 
 export default function AiGuidePromo() {
   return (
-    <section className="relative overflow-hidden bg-navy-900 py-16 sm:py-20">
+    <section
+      id="ai-search-guide"
+      className="relative scroll-mt-20 overflow-hidden bg-navy-900 py-16 sm:scroll-mt-[88px] sm:py-20"
+    >
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -top-32 right-0 h-[420px] w-[420px] rounded-full bg-orange-500/10 blur-3xl" />
         <div className="absolute -bottom-32 left-0 h-[360px] w-[360px] rounded-full bg-navy-700/50 blur-3xl" />
