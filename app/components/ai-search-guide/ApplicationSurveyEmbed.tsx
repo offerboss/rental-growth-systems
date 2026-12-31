@@ -25,7 +25,7 @@ const INITIAL_HEIGHT = 500;
 
 export default function ApplicationSurveyEmbed() {
   return (
-    <div className="rounded-2xl border border-gray-200/70 bg-white p-4 shadow-[0_12px_32px_-16px_rgba(15,27,45,0.18)] sm:p-6">
+    <div className="rounded-2xl bg-white p-3">
       <iframe
         src={`https://api.leadconnectorhq.com/widget/survey/${GHL_SURVEY_ID}`}
         id={GHL_SURVEY_ID}

@@ -41,8 +41,8 @@ export default function AiSearchGuideThankYouPage() {
 
         <section className="bg-white py-10 sm:py-14">
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-            <div className="grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
-              {/* Left column: guide confirmation */}
+            <div className="grid gap-10 lg:grid-cols-[2fr_3fr] lg:items-start lg:gap-14">
+              {/* Left column (~40%): guide confirmation */}
               <div className="text-center lg:text-left">
                 <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-orange-100 lg:mx-0">
                   <svg
@@ -61,9 +61,8 @@ export default function AiSearchGuideThankYouPage() {
                   You&apos;re One Step Ahead of the Competition.
                 </h1>
                 <p className="mt-4 text-lg leading-relaxed text-gray-500">
-                  We&apos;ve received your request and your copy of The AI Search Revolution is on
-                  its way to your inbox. If it doesn&apos;t arrive in a few minutes, check your
-                  spam folder — or just download it directly below.
+                  Your copy of The AI Search Revolution is on its way to your inbox. You can also
+                  download it directly below.
                 </p>
 
                 <div className="mt-6">
@@ -78,22 +77,32 @@ export default function AiSearchGuideThankYouPage() {
                 </div>
               </div>
 
-              {/* Right column: VSL + application */}
+              {/* Right column (~60%): VSL */}
               <div>
-                <VslPlayer src={VSL_VIDEO_URL} />
-
-                <h2 className="mt-8 text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
-                  See If Rental Growth Systems Is a Fit for Your Company
+                <h2 className="text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
+                  Discover How to Win More High-Value Rental Jobs.
                 </h2>
-                <p className="mt-3 text-base leading-relaxed text-gray-500">
-                  Complete the brief application below. We&apos;ll review your market, service
-                  area, and current growth goals before recommending the right next step.
-                </p>
-
-                <div className="mt-6">
-                  <ApplicationSurveyEmbed />
+                <div className="mt-4">
+                  <VslPlayer src={VSL_VIDEO_URL} />
                 </div>
+                <p className="mt-3 text-center text-sm text-gray-400">Watch the 5-minute video.</p>
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-gray-50 py-12 sm:py-16">
+          <div className="mx-auto max-w-6xl px-4 text-center sm:px-6 lg:px-8">
+            <h2 className="text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
+              See If Rental Growth Systems Is a Fit for Your Company
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-gray-500">
+              Complete the brief application below. We&apos;ll review your market, service area,
+              and current growth goals before recommending the right next step.
+            </p>
+
+            <div className="mx-auto mt-6 max-w-[700px]">
+              <ApplicationSurveyEmbed />
             </div>
           </div>
         </section>
