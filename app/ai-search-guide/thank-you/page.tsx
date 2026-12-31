@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 
+import ApplicationSurveyEmbed from "../../components/ai-search-guide/ApplicationSurveyEmbed";
 import Footer from "../../components/Footer";
 import Header from "../../components/Header";
 import TrackedCta from "../../components/TrackedCta";
-import { BOOKING_URL } from "../../lib/links";
 import FormSubmitTracking from "./FormSubmitTracking";
+import VslPlayer from "./VslPlayer";
 
 // Nebula's hosted PDF — delivered automatically by the GHL email workflow;
 // this link is the on-page fallback for visitors who don't see that email.
@@ -38,76 +39,61 @@ export default function AiSearchGuideThankYouPage() {
             ai_guide_form_submit push this relies on. */}
         <FormSubmitTracking />
 
-        <section className="bg-white py-20 sm:py-28">
-          <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
-            <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-orange-100">
-              <svg
-                className="h-8 w-8 text-orange-500"
-                fill="none"
-                viewBox="0 0 24 24"
-                strokeWidth={2}
-                stroke="currentColor"
-                aria-hidden="true"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
-              </svg>
-            </div>
+        <section className="bg-white py-10 sm:py-14">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="grid gap-10 lg:grid-cols-2 lg:items-start lg:gap-14">
+              {/* Left column: guide confirmation */}
+              <div className="text-center lg:text-left">
+                <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-orange-100 lg:mx-0">
+                  <svg
+                    className="h-7 w-7 text-orange-500"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth={2}
+                    stroke="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path strokeLinecap="round" strokeLinejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                  </svg>
+                </div>
 
-            <h1 className="mt-6 text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl">
-              You&apos;re One Step Ahead of the Competition.
-            </h1>
-            <p className="mt-5 text-lg leading-relaxed text-gray-500">
-              We&apos;ve received your request and your copy of The AI Search Revolution is on its
-              way to your inbox. If it doesn&apos;t arrive in a few minutes, check your spam
-              folder — or just download it directly below.
-            </p>
+                <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-navy-900 sm:text-4xl">
+                  You&apos;re One Step Ahead of the Competition.
+                </h1>
+                <p className="mt-4 text-lg leading-relaxed text-gray-500">
+                  We&apos;ve received your request and your copy of The AI Search Revolution is on
+                  its way to your inbox. If it doesn&apos;t arrive in a few minutes, check your
+                  spam folder — or just download it directly below.
+                </p>
 
-            <div className="mt-8">
-              <TrackedCta
-                href={GUIDE_PDF_URL}
-                event="ai_guide_download"
-                newTab
-                className="inline-flex items-center rounded-lg bg-orange-500 px-8 py-3.5 text-base font-semibold text-white shadow-lg transition-all hover:bg-orange-600 hover:shadow-xl active:scale-[0.98]"
-              >
-                Download Your Guide
-              </TrackedCta>
-            </div>
-          </div>
-        </section>
-
-        <section className="bg-gray-50 py-16 sm:py-20">
-          <div className="mx-auto max-w-2xl px-4 text-center sm:px-6 lg:px-8">
-            <h2 className="text-2xl font-bold tracking-tight text-navy-900 sm:text-3xl">
-              Want Help Putting These Strategies Into Action?
-            </h2>
-            <p className="mt-4 text-base leading-relaxed text-gray-500">
-              Rental Growth Systems helps rental companies build practical systems for visibility,
-              trust, customer acquisition, repeat revenue and operational efficiency.
-            </p>
-
-            <div className="mx-auto mt-8 w-full max-w-[960px]">
-              <div className="relative aspect-video overflow-hidden rounded-2xl bg-navy-900 shadow-[0_12px_32px_-16px_rgba(15,27,45,0.28)]">
-                <video
-                  controls
-                  preload="none"
-                  playsInline
-                  className="absolute inset-0 h-full w-full object-contain"
-                >
-                  <source src={VSL_VIDEO_URL} type="video/mp4" />
-                  Your browser does not support playback of this video.
-                </video>
+                <div className="mt-6">
+                  <TrackedCta
+                    href={GUIDE_PDF_URL}
+                    event="ai_guide_download"
+                    newTab
+                    className="inline-flex items-center rounded-lg bg-orange-500 px-8 py-3.5 text-base font-semibold text-white shadow-lg transition-all hover:bg-orange-600 hover:shadow-xl active:scale-[0.98]"
+                  >
+                    Download Your Guide
+                  </TrackedCta>
+                </div>
               </div>
-            </div>
 
-            <div className="mt-8">
-              <TrackedCta
-                href={BOOKING_URL}
-                event="ai_guide_fit_call_click"
-                newTab
-                className="inline-flex items-center rounded-lg border-2 border-navy-900 px-8 py-3.5 text-base font-semibold text-navy-900 transition-all hover:bg-navy-900 hover:text-white active:scale-[0.98]"
-              >
-                Book a Quick Fit Call
-              </TrackedCta>
+              {/* Right column: VSL + application */}
+              <div>
+                <VslPlayer src={VSL_VIDEO_URL} />
+
+                <h2 className="mt-8 text-xl font-bold tracking-tight text-navy-900 sm:text-2xl">
+                  See If Rental Growth Systems Is a Fit for Your Company
+                </h2>
+                <p className="mt-3 text-base leading-relaxed text-gray-500">
+                  Complete the brief application below. We&apos;ll review your market, service
+                  area, and current growth goals before recommending the right next step.
+                </p>
+
+                <div className="mt-6">
+                  <ApplicationSurveyEmbed />
+                </div>
+              </div>
             </div>
           </div>
         </section>
