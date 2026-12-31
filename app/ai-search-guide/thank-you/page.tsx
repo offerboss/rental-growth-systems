@@ -11,6 +11,12 @@ import FormSubmitTracking from "./FormSubmitTracking";
 const GUIDE_PDF_URL =
   "https://files.leadconnectorhq.com/file/6b31191d666e5342570a66e4/rgs-the-ai-search-revolution-2027-2028.pdf";
 
+// Optimized web MP4 (confirmed 2026-12-31): video/mp4, ~88MB, decodes and
+// plays correctly in Chrome (1280x720, real frames decoding during
+// playback) — unlike the earlier .mov source, which never rendered video.
+const VSL_VIDEO_URL =
+  "https://files.leadconnectorhq.com/file/6b35c427e0163742deae3fa6/rgs-vsl-web.mp4";
+
 const PAGE_TITLE = "Thank You — Your AI Search Revolution Guide";
 
 export const metadata: Metadata = {
@@ -78,6 +84,21 @@ export default function AiSearchGuideThankYouPage() {
               Rental Growth Systems helps rental companies build practical systems for visibility,
               trust, customer acquisition, repeat revenue and operational efficiency.
             </p>
+
+            <div className="mx-auto mt-8 w-full max-w-[960px]">
+              <div className="relative aspect-video overflow-hidden rounded-2xl bg-navy-900 shadow-[0_12px_32px_-16px_rgba(15,27,45,0.28)]">
+                <video
+                  controls
+                  preload="none"
+                  playsInline
+                  className="absolute inset-0 h-full w-full object-contain"
+                >
+                  <source src={VSL_VIDEO_URL} type="video/mp4" />
+                  Your browser does not support playback of this video.
+                </video>
+              </div>
+            </div>
+
             <div className="mt-8">
               <TrackedCta
                 href={BOOKING_URL}
